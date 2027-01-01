@@ -1,6 +1,6 @@
 # UniGate: University Management System
 
-**Graduation project · Delta Technological University, Egypt · June 2026**
+**Graduation project · Delta Technological University, Egypt · June 2026**<br>
 **Grade: Excellent (94.85%)**
 
 UniGate is a university management system built by a team as our graduation project. It brings the university's day-to-day academic work into one web application, backed by a single REST API and a relational database.
@@ -17,7 +17,7 @@ I was the backend developer on the team and owned three parts end to end:
 | --- | --- |
 | **ASP.NET Core Web API** | The REST API the application runs on: controllers, request/response models, validation, business logic and the authentication pipeline. |
 | **SQL Server database** | The relational schema: entities, keys, relationships and constraints, implemented with Entity Framework Core and kept in sync with migrations. |
-| **Student-side module** | The complete student module: its API endpoints, the business rules behind them, and the database queries that serve every student-facing feature. |
+| **The Student side** | The complete student-facing application, end to end: the student dashboard and all of its screens and flows, with the API endpoints, business rules and database queries behind them. |
 
 ---
 
@@ -58,9 +58,9 @@ I was the backend developer on the team and owned three parts end to end:
 
 ---
 
-## Modules
+## The Student side
 
-UniGate is organised into modules around the university's main actors and records, each following the same layering. The **Student module** is the one I owned from the database tables up to the API endpoints.
+UniGate serves several sides of the university. The **Student side** is the student-facing application: the student dashboard and every screen and flow in it. I built that side end to end, from the database tables through the API to the screens the student uses.
 
 ---
 
@@ -76,13 +76,13 @@ UniGate is organised into modules around the university's main actors and record
 
 ## Screenshots
 
-> **Screenshots to be added.** This section is reserved for UI screenshots of the Student module and the API documentation. Nothing is shown here yet.
+> **Screenshots to be added.** This section is reserved for UI screenshots of the Student dashboard and the API documentation. Nothing is shown here yet.
 
 ---
 
 ## Team
 
-UniGate was a team graduation project at Delta Technological University. My role was backend: the ASP.NET Core Web API, the SQL Server database and the Student-side module.
+UniGate was a team graduation project at Delta Technological University. My role was backend: the ASP.NET Core Web API, the SQL Server database, and the entire Student side of the application.
 
 ---
 
